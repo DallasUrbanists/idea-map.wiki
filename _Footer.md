@@ -1,0 +1,1 @@
+Idea Map v2 · [Repository](https://github.com/DallasUrbanists/idea-map) · [Backlog](https://github.com/DallasUrbanists/idea-map/issues) · [Milestones](https://github.com/DallasUrbanists/idea-map/milestones) · Planning baseline; implementation status is tracked in issues.

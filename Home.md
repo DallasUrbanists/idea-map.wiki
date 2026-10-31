@@ -1,9 +1,32 @@
 # Idea Map v2 planning hub
 
-This wiki records the approved rebuild plan for Dallas Urbanists Idea Map. All application and cloud capabilities described here are planned until their implementation issues contain verification evidence. This planning pass does not provision infrastructure or modify application code.
+This wiki is the working specification and contributor navigation for the [new Idea Map repository](https://github.com/DallasUrbanists/idea-map). The initial pass establishes Projects, milestones, issues and documentation; code and cloud resources are future implementation work.
 
-The delivery order is contributor foundation, deployable platform, private alpha, public pilot, v2 community/enrichment, and full v1 capability parity with migration. A pilot may precede full parity.
+Start with [product scope](Product-Vision-and-Scope), [roadmap and gates](Roadmap-and-Milestones), [implementation issue index](Implementation-Issue-Index) and [v1 parity matrix](V1-Capability-and-Migration-Matrix).
 
-The baseline stack is Vue/Nuxt/TypeScript, scoped CSS and design tokens (no Tailwind), Storybook/Reka UI, Firebase Hosting and Authentication, Cloud Run, Neon PostgreSQL/PostGIS, Cloud Tasks, Cloud Storage, Resend, and Firestore for selected real-time projections.
+## Architecture and delivery
 
-Roadmap, project links, specifications, and implementation issue indexes are being published as one planning baseline. README, CONTRIBUTING, and coding-agent files will be delivered through their implementation issues, not this wiki initialization.
+- [Technology decisions](Architecture-and-Technology-Decisions)
+- [Cloud infrastructure and cost model](Cloud-Infrastructure-and-Cost-Model)
+- [Data model and ownership](Data-Model-and-Ownership)
+- [Background jobs and enrichment](Background-Jobs-and-Enrichment)
+- [Real-time delivery and notifications](Real-Time-Delivery-and-Notifications)
+- [Package boundaries and releases](Package-Boundaries-and-Releases)
+- [Deployment, recovery and operations](Deployment-Recovery-and-Operations)
+
+## Product specifications
+
+- [Accounts and guest submissions](Accounts-and-Guest-Submissions)
+- [Moderation and publication](Moderation-and-Publication)
+- [Summary clarification journey](Summary-Clarification-Journey)
+- [Discussion, likes and follows](Discussion-Likes-and-Follows)
+- [First-party analytics](First-Party-Analytics)
+
+## Contributing
+
+- [Developer setup target and troubleshooting](Developer-Setup-and-Troubleshooting)
+- [AI-assisted development](AI-Assisted-Development)
+- [Design system and Storybook](Design-System-and-Storybook)
+- [Testing and definition of done](Testing-and-Definition-of-Done)
+
+Accepted planning decisions are a baseline for implementation, not claims that services/files/features already exist. Record reviewed changes in decision records and update affected issues/wiki pages together. [Planning manifest](Planning-Manifest) preserves the machine-readable initial backlog.
