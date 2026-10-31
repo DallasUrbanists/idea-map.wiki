@@ -1,6 +1,6 @@
 # V1 capability and migration matrix
 
-Reference v1 repository: [DallasUrbanists/improvement-map](https://github.com/DallasUrbanists/improvement-map), inspected baseline commit [ee0552e](https://github.com/DallasUrbanists/improvement-map/tree/ee0552e3348a286b69e2540aa332217cdecd28cb). Local uncommitted work observed during planning is not part of that immutable baseline; audit it separately before migration. Treat this as an initial capability inventory requiring evidence in [#84](https://github.com/DallasUrbanists/idea-map/issues/84) and [#92](https://github.com/DallasUrbanists/idea-map/issues/92).
+Reference v1 repository: [DallasUrbanists/improvement-map](https://github.com/DallasUrbanists/improvement-map), committed staging baseline [ee0552e](https://github.com/DallasUrbanists/improvement-map/tree/ee0552e3348a286b69e2540aa332217cdecd28cb). The [pinned route, service and documentation inventory](https://github.com/DallasUrbanists/idea-map/blob/d796261de358e5b218fc6723d80246ba8aa5d53b/docs/migration/v1-parity-matrix.md) in [PR #117](https://github.com/DallasUrbanists/idea-map/pull/117) uses committed source only; classifications and redesign intent remain subject to maintainer review. Committed code alone does not establish the deployed revision or enabled features. [#92](https://github.com/DallasUrbanists/idea-map/issues/92) tracks deeper backend and dataset evidence.
 
 | Capability | V2 ownership / acceptance |
 | --- | --- |
