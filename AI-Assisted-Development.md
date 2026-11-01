@@ -1,18 +1,85 @@
 # AI-assisted development
 
-AI tools are optional contributor aids; contributors remain responsible for understanding, reviewing and validating changes. Keep one canonical repository instruction source and thin harness-specific entry points to prevent conflicting copies. The files described here are planned backlog work, not files already present in the new repository.
+AI tools are optional. You are responsible for understanding, reviewing, and
+checking any changes you submit.
 
-Create a root AGENTS.md that directs agents to canonical project guidance. Add a Claude Code CLAUDE.md entry point and GitHub Copilot repository instructions under .github/copilot-instructions.md as appropriate. Document VS Code instruction discovery and supported agent modes. Path-specific instructions should have clear scope and avoid duplicating global rules.
+## Project instructions
 
-Canonical guidance must describe architecture/package boundaries, component/story discovery, native development, focused validation, test ownership, privacy/security, secret handling, migration safety and definition of done. Prohibit unnecessary test proliferation and baseline regeneration merely to pass checks. Require concrete evidence and stop unsupported assumptions from becoming invented component APIs.
+Start with [AGENTS.md](https://github.com/DallasUrbanists/idea-map/blob/main/AGENTS.md).
+It links to the contributor guide and the task-oriented agent guide. Follow any
+more specific instructions in the directories you change.
 
-CONTRIBUTING should cover installing/authenticating one's chosen harness, opening the project root, checking loaded instructions, selecting a bounded issue, reviewing the proposed diff, running appropriate checks and preparing a reviewable PR. Do not put credentials into prompts or tracked files. Explain provider costs, permissions and context limits without requiring a particular paid product.
+The repository also has entry points for particular tools:
 
-Harness guidance changes; verify current official documentation during implementation:
+- [CLAUDE.md](https://github.com/DallasUrbanists/idea-map/blob/main/CLAUDE.md)
+  directs Claude Code to the shared instructions.
+- [.github/copilot-instructions.md](https://github.com/DallasUrbanists/idea-map/blob/main/.github/copilot-instructions.md)
+  does the same for GitHub Copilot.
 
-- [Codex repository guidance](https://developers.openai.com/codex/guides/agents-md/)
-- [Claude Code memory/instructions](https://code.claude.com/docs/en/memory)
-- [GitHub Copilot repository instructions](https://docs.github.com/en/copilot/how-tos/configure-custom-instructions/add-repository-instructions)
-- [VS Code custom instructions](https://code.visualstudio.com/docs/agent-customization/custom-instructions)
+Keep these entry points short and link to the shared guidance. Copying rules
+between files makes them harder to keep consistent.
 
-Verify instruction discovery with a small controlled task for each documented harness. Use a clear handoff: issue, scope, relevant stories/contracts, changed behavior, validation and remaining limitations.
+## Set up your tool
+
+Use the provider's current instructions to install your tool and sign in:
+
+- [Codex quickstart](https://learn.chatgpt.com/docs/cli): start `codex` from
+  the repository folder, or choose that folder as your project.
+- [Claude Code quickstart](https://code.claude.com/docs/en/quickstart): use
+  the installer for your operating system, check `claude --version`, and start
+  `claude` from the repository folder.
+- [Copilot IDE quickstart](https://docs.github.com/en/copilot/get-started/quickstart-for-using-github-copilot-in-your-ide):
+  set up a supported editor and account, then open the repository and Copilot Chat.
+
+VS Code is an editor. Your chosen extension or agent supplies the AI features.
+Follow that tool's setup instructions, including sign-in and permission settings.
+Other tools can use the same project guidance; provide the files manually if needed.
+
+Check costs, usage limits, and permissions before starting. Never include
+credentials, private data, or production content in prompts. Use synthetic examples.
+
+## Check which instructions are loaded
+
+A correct-sounding answer does not guarantee that a tool read the project files.
+Check its sources or context display as well as its answer.
+
+| Tool | What to check | Official reference |
+| --- | --- | --- |
+| Codex | It discovers `AGENTS.md` instructions along the directory path. Check that you opened the intended project folder. | [Instruction discovery](https://developers.openai.com/codex/guides/agents-md/) |
+| Claude Code | Run `/context` to inspect loaded `CLAUDE.md` files and rules. | [Memory and instructions](https://code.claude.com/docs/en/memory) |
+| GitHub Copilot | Inspect the response references for the repository instructions. | [Repository instructions](https://docs.github.com/en/copilot/how-tos/configure-custom-instructions/add-repository-instructions) |
+| VS Code | Use **Chat: Open Customizations**, check the selected tool's settings, and expand response References. | [Custom instructions](https://code.visualstudio.com/docs/agent-customization/custom-instructions) |
+
+Instruction loading varies by tool and mode. A Markdown link does not guarantee
+that the linked file was loaded. Inline suggestions may use different context
+from chat.
+
+If guidance is missing, attach these files or explicitly ask the tool to read them:
+
+- `AGENTS.md`
+- `CONTRIBUTING.md`
+- `docs/agent-guidance.md`
+
+Then ask it to name the files it read and summarize the checks and data-protection
+rules for a small documentation change. Allow file reading, but don't approve edits,
+setup commands, or tests for this first exercise.
+
+If it still misses instructions, check the project folder, tool settings, and
+current provider documentation before asking it to make changes.
+
+## Work and hand off for review
+
+Choose a small issue, review the proposed approach and diff, and run the checks
+appropriate to the change. The repository's agent guide covers package boundaries,
+component reuse, validation, privacy, and safe database work.
+
+In the pull request, describe the issue, changed behavior, checks you actually ran,
+and any remaining limitations. Treat generated output as a proposal to review.
+
+## Verification status
+
+The setup and instruction links were checked against official documentation on
+2026-10-31. Interfaces change; follow the provider's current instructions if they
+differ. Hands-on checks of each tool in a fresh checkout remain tracked in
+[#33](https://github.com/DallasUrbanists/idea-map/issues/33); they have not been
+completed as part of the onboarding documentation.
