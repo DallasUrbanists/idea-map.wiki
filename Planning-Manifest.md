@@ -2,6 +2,12 @@
 
 Machine-readable source for the initial approved backlog. The issue index links the published implementation work; this snapshot preserves acceptance criteria and dependency keys.
 
+The initial backlog records the earlier private-alpha/public-pilot sequence.
+The open MVP beta uses the narrower acceptance and dependency changes linked
+from [Roadmap and Milestones](Roadmap-and-Milestones). Full moderation and
+later feature requirements remain tracked separately; no initial backlog
+entry constitutes evidence of implementation or launch readiness.
+
 ```json
 {
   "projects": [

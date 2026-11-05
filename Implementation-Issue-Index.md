@@ -4,6 +4,23 @@ The backlog is grouped into independent area Projects and coordinated through [s
 
 108 initial issues: 12 area trackers, 92 implementation/decision issues and 4 explicitly deferred candidates. Priorities use P0–P3 issue labels so they remain visible in public Projects. All issues are unassigned; no due dates were invented.
 
+### Open MVP beta work
+
+The beta acceptance gate is #103 with its reviewed beta scope. Core work uses
+#36/#37, #41/#43/#44/#45, #47/#48/#49, #50 and the relevant #32 operational
+acceptance, plus [immediate publication #246](https://github.com/DallasUrbanists/idea-map/issues/246),
+[reporting/removal #247](https://github.com/DallasUrbanists/idea-map/issues/247) and
+[versioned consent #248](https://github.com/DallasUrbanists/idea-map/issues/248).
+
+Full #55 review tooling, #128 scoring, #129 trusted history and #53 timed
+approval are post-beta dependencies for reviewed publication. #51 dictation,
+#57 summaries, #68 generated diagrams and #33 contributor-platform completion
+do not block the beta unless an enabled or promised feature depends on them.
+
+Existing issues retain their own acceptance criteria and current states.
+The area listings below record initial planning assignments; live issues and
+milestones reflect subsequent changes.
+
 ## Deferred candidates
 
 - [#105 Web Push / FCM](https://github.com/DallasUrbanists/idea-map/issues/105)

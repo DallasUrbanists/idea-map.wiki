@@ -2,6 +2,31 @@
 
 Milestones express completion gates; they have no invented dates or assignees. Work can proceed across areas as dependencies permit.
 
+### Open MVP beta
+
+The next public release is a lightly promoted open MVP beta. Its launch gate is
+the scoped beta acceptance checklist, not completion of every moderation,
+enrichment, contributor-platform or parity issue.
+
+1. Complete the durable browse-and-submit journey and accessible core controls.
+2. Implement explicit immediate publication with private-data and ownership
+   boundaries, technical upload/rate limits, report/removal handling and a
+   posting pause procedure.
+3. Align public notices, policies and versioned submission consent, then
+   demonstrate removal, rollback and restore for the release candidate.
+4. Open the beta after a recorded acceptance and separately authorized
+   deployment; invite stakeholders and collect feedback.
+5. Use beta findings to prioritize full moderation, enrichment, community
+   features and later parity/migration work.
+
+Full scoring, trusted-history and timed approval retain their own acceptance
+requirements and remain disabled during beta. See the
+[beta release policy](https://github.com/DallasUrbanists/idea-map/blob/a956e5cb2bbe6cd14da68cc0e5012ea7e72f518d/docs/policies/beta-release-policy.md)
+and the reviewed dependency changes in the issue tracker.
+
+The table below records the initial planning baseline; the live milestones and
+open MVP beta scope above reflect subsequent decisions.
+
 | Gate | Acceptance |
 | --- | --- |
 | [M0](https://github.com/DallasUrbanists/idea-map/milestone/1) Planning baseline | Linked projects, backlog, decision records and v1 capability matrix published. |

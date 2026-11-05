@@ -9,3 +9,19 @@ Create daily database backups and document Neon restore/history capabilities for
 Runbooks cover broken deployments, migration failures, provider outage, runaway queues/fan-out, leaked credentials, moderation abuse, stale projections and media failures. Use replay/deduplication controls and audit dangerous administrative actions.
 
 Before pilot: demonstrate rollback, restore, private-content isolation, quota/cost controls, social previews, mobile/accessibility and draft survival. Before v1 retirement: validate data counts/IDs, asset permissions, old URL continuity, browser-local migration limitations, coexistence and a reversible cutover.
+
+### Open MVP beta operations
+
+Beta operators need named report/removal and recovery owners, a tested posting
+pause procedure, bounded provider/resource use, useful health/error signals and
+an isolated rollback/restore rehearsal. The accepted targets remain at most
+24 hours of data loss and 24 hours of recovery, and restores must not republish
+removed content.
+
+The beta uses no-store responses for real public content until effective
+invalidation is accepted. Optional moderation/enrichment processing remains
+disabled unless its own review and operational requirements are met.
+
+The production destination is mapmy.town and staging remains staging.ideam.app.
+These names do not establish that the beta is live or authorize deployment,
+credentials, permissions or changes to the existing service.

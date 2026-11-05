@@ -1,11 +1,27 @@
 # Product vision and scope
 
-Idea Map v2 helps people propose and develop local improvements. The rebuild aims to make delivery faster, welcome contributors and support sustained feature growth. Preserve v1 capabilities while improving architecture and user experience; parity is a capability contract, not a requirement to copy every screen.
+Idea Map helps people propose and develop local improvements. The open MVP beta
+demonstrates the core experience to personally invited stakeholders and
+potential supporters while remaining publicly accessible.
 
-The first pass creates planning artifacts only. Application code, infrastructure provisioning, README, CONTRIBUTING and agent support files are implementation backlog work. The existing improvement-map application and services remain operational during development.
+The beta includes locating an idea, entering text and supported photos,
+preserving an interrupted draft, submitting, and browsing the resulting post
+on a map/list and stable detail page. Posts publish immediately after durable
+acceptance and technical validation, without pre-publication content review or
+automated moderation.
 
-The public pilot is a deliberate subset of full parity. Submission, persistent drafts, moderation, approved idea pages, maps, accessible core components and recovery must work before the pilot. Community, richer enrichment, reusable packages and presentation modes have later completion gates. Follow each issue's milestone rather than treating every feature as a pilot requirement.
+Private data, ownership checks, technical abuse limits, authorized removal,
+accessible core controls and operational recovery remain part of beta
+acceptance. A short notice explains that the site is an early beta, posts are
+public and unreviewed, and participants should not submit sensitive personal
+information.
 
-Scope includes account-optional submission; verified ownership; review before publication; summary clarification; asynchronous enrichment; maps and saved content; comments, likes, follows and notifications; first-party analytics; social previews; independent renderer and Streetmix packages; TV/presenter/audience experiences; migration and stable permalinks.
+Full moderation and scoring, richer enrichment, community features,
+presentation modes and complete predecessor-service parity follow beta.
+Existing issue criteria remain attached to those features; the
+[beta release policy](https://github.com/DallasUrbanists/idea-map/blob/a956e5cb2bbe6cd14da68cc0e5012ea7e72f518d/docs/policies/beta-release-policy.md)
+and [acceptance procedure](https://github.com/DallasUrbanists/idea-map/blob/a956e5cb2bbe6cd14da68cc0e5012ea7e72f518d/docs/test-procedures/beta-acceptance.md)
+define the smaller launch scope.
 
-Deferred: Web Push/FCM, cloud transcription, audio-upload transcription and additional browser speech recovery/diagnostics. Current dictation is retained with draft protection. See [roadmap](Roadmap-and-Milestones) and [implementation index](Implementation-Issue-Index).
+The existing service remains operational. Beta planning does not authorize
+migration, production cutover or retirement.

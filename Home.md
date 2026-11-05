@@ -1,8 +1,18 @@
 # Idea Map v2 planning hub
 
-This wiki is the working specification and contributor navigation for the [new Idea Map repository](https://github.com/DallasUrbanists/idea-map). The initial pass establishes Projects, milestones, issues and documentation; code and cloud resources are future implementation work.
+Idea Map helps people share and explore ideas for improving the places where
+they live. The next release is an open MVP beta: publicly accessible, promoted
+mainly through personal invitations, and focused on demonstrating the core
+browse-and-submit experience and collecting feedback.
 
-Start with [product scope](Product-Vision-and-Scope), [roadmap and gates](Roadmap-and-Milestones), [implementation issue index](Implementation-Issue-Index) and [v1 parity matrix](V1-Capability-and-Migration-Matrix).
+Start with [Product Vision and Scope](Product-Vision-and-Scope), the
+[roadmap](Roadmap-and-Milestones), and the
+[beta release policy](https://github.com/DallasUrbanists/idea-map/blob/a956e5cb2bbe6cd14da68cc0e5012ea7e72f518d/docs/policies/beta-release-policy.md).
+The [beta acceptance procedure](https://github.com/DallasUrbanists/idea-map/blob/a956e5cb2bbe6cd14da68cc0e5012ea7e72f518d/docs/test-procedures/beta-acceptance.md)
+defines the evidence needed for launch; issues track implementation work. These
+repository documents are in [draft PR #249](https://github.com/DallasUrbanists/idea-map/pull/249).
+See also the [implementation issue index](Implementation-Issue-Index) and
+[v1 parity matrix](V1-Capability-and-Migration-Matrix).
 
 ## Architecture and delivery
 
@@ -29,4 +39,7 @@ Start with [product scope](Product-Vision-and-Scope), [roadmap and gates](Roadma
 - [Design system and Storybook](Design-System-and-Storybook)
 - [Testing and definition of done](Testing-and-Definition-of-Done)
 
-Accepted planning decisions are a baseline for implementation, not claims that services/files/features already exist. Record reviewed changes in decision records and update affected issues/wiki pages together. [Planning manifest](Planning-Manifest) preserves the machine-readable initial backlog.
+Maintainers should keep accepted decisions, issue dependencies and repository
+policies consistent. Documentation describes intended behavior; a selected
+domain or completed foundation issue does not establish that the public beta
+is deployed or accepted. [Planning manifest](Planning-Manifest) preserves the machine-readable initial backlog.
