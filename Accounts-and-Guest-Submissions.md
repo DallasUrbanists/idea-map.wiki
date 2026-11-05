@@ -15,8 +15,8 @@ immediately without content review; publication does not verify an email,
 establish ownership or grant trusted-user credit.
 
 In reviewed-publication mode, unapproved revisions remain private under the
-[moderation policy](https://github.com/DallasUrbanists/idea-map/blob/a956e5cb2bbe6cd14da68cc0e5012ea7e72f518d/docs/policies/moderation-policy.md).
-The [beta release policy](https://github.com/DallasUrbanists/idea-map/blob/a956e5cb2bbe6cd14da68cc0e5012ea7e72f518d/docs/policies/beta-release-policy.md)
+[moderation policy](https://github.com/DallasUrbanists/idea-map/blob/2332daca062204db15bb8677e07a51c0cba653d3/docs/policies/moderation-policy.md).
+The [beta release policy](https://github.com/DallasUrbanists/idea-map/blob/2332daca062204db15bb8677e07a51c0cba653d3/docs/policies/beta-release-policy.md)
 defines immediate-publication behavior without changing guest/account
 authorization requirements.
 

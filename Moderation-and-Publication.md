@@ -20,6 +20,6 @@ provider review, trusted-history, moderator-control and publication/privacy
 acceptance gates. Those features are post-beta work; the old fixed six-hour
 guest rule is superseded.
 
-The [moderation policy](https://github.com/DallasUrbanists/idea-map/blob/a956e5cb2bbe6cd14da68cc0e5012ea7e72f518d/docs/policies/moderation-policy.md)
-defines the two modes. The [beta release policy](https://github.com/DallasUrbanists/idea-map/blob/a956e5cb2bbe6cd14da68cc0e5012ea7e72f518d/docs/policies/beta-release-policy.md)
+The [moderation policy](https://github.com/DallasUrbanists/idea-map/blob/2332daca062204db15bb8677e07a51c0cba653d3/docs/policies/moderation-policy.md)
+defines the two modes. The [beta release policy](https://github.com/DallasUrbanists/idea-map/blob/2332daca062204db15bb8677e07a51c0cba653d3/docs/policies/beta-release-policy.md)
 defines the beta boundary and safeguards.

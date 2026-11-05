@@ -21,7 +21,7 @@ enrichment, contributor-platform or parity issue.
 
 Full scoring, trusted-history and timed approval retain their own acceptance
 requirements and remain disabled during beta. See the
-[beta release policy](https://github.com/DallasUrbanists/idea-map/blob/a956e5cb2bbe6cd14da68cc0e5012ea7e72f518d/docs/policies/beta-release-policy.md)
+[beta release policy](https://github.com/DallasUrbanists/idea-map/blob/2332daca062204db15bb8677e07a51c0cba653d3/docs/policies/beta-release-policy.md)
 and the reviewed dependency changes in the issue tracker.
 
 The table below records the initial planning baseline; the live milestones and

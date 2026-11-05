@@ -7,10 +7,14 @@ browse-and-submit experience and collecting feedback.
 
 Start with [Product Vision and Scope](Product-Vision-and-Scope), the
 [roadmap](Roadmap-and-Milestones), and the
-[beta release policy](https://github.com/DallasUrbanists/idea-map/blob/a956e5cb2bbe6cd14da68cc0e5012ea7e72f518d/docs/policies/beta-release-policy.md).
-The [beta acceptance procedure](https://github.com/DallasUrbanists/idea-map/blob/a956e5cb2bbe6cd14da68cc0e5012ea7e72f518d/docs/test-procedures/beta-acceptance.md)
-defines the evidence needed for launch; issues track implementation work. These
-repository documents are in [draft PR #249](https://github.com/DallasUrbanists/idea-map/pull/249).
+[beta release policy](https://github.com/DallasUrbanists/idea-map/blob/2332daca062204db15bb8677e07a51c0cba653d3/docs/policies/beta-release-policy.md).
+The [beta acceptance procedure](https://github.com/DallasUrbanists/idea-map/blob/2332daca062204db15bb8677e07a51c0cba653d3/docs/test-procedures/beta-acceptance.md)
+defines the evidence needed for launch; issues track implementation work. The
+[beta Terms of Use](https://github.com/DallasUrbanists/idea-map/blob/2332daca062204db15bb8677e07a51c0cba653d3/docs/policies/beta-terms-of-use-policy.md)
+and [participant notice policy](https://github.com/DallasUrbanists/idea-map/blob/2332daca062204db15bb8677e07a51c0cba653d3/docs/policies/beta-participant-notice-policy.md)
+define beta-mode consent and notices. Documentation acceptance does not itself
+authorize beta activation or deployment.
+
 See also the [implementation issue index](Implementation-Issue-Index) and
 [v1 parity matrix](V1-Capability-and-Migration-Matrix).
 

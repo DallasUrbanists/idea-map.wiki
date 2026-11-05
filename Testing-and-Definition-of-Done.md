@@ -8,7 +8,7 @@ The beta's essential journeys cover guest/account submission, draft and upload
 recovery, registered-email login interruption, verified ownership, immediate
 publication, map/list browsing, stable detail links, private-data isolation,
 accessible core controls, authorized removal and operational recovery.
-Reviewers should use the [beta acceptance procedure](https://github.com/DallasUrbanists/idea-map/blob/a956e5cb2bbe6cd14da68cc0e5012ea7e72f518d/docs/test-procedures/beta-acceptance.md).
+Reviewers should use the [beta acceptance procedure](https://github.com/DallasUrbanists/idea-map/blob/2332daca062204db15bb8677e07a51c0cba653d3/docs/test-procedures/beta-acceptance.md).
 
 Score-based review, summary clarification, discussion/follow permissions,
 richer previews, migration and permalink continuity remain covered by their

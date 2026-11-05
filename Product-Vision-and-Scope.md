@@ -19,8 +19,8 @@ information.
 Full moderation and scoring, richer enrichment, community features,
 presentation modes and complete predecessor-service parity follow beta.
 Existing issue criteria remain attached to those features; the
-[beta release policy](https://github.com/DallasUrbanists/idea-map/blob/a956e5cb2bbe6cd14da68cc0e5012ea7e72f518d/docs/policies/beta-release-policy.md)
-and [acceptance procedure](https://github.com/DallasUrbanists/idea-map/blob/a956e5cb2bbe6cd14da68cc0e5012ea7e72f518d/docs/test-procedures/beta-acceptance.md)
+[beta release policy](https://github.com/DallasUrbanists/idea-map/blob/2332daca062204db15bb8677e07a51c0cba653d3/docs/policies/beta-release-policy.md)
+and [acceptance procedure](https://github.com/DallasUrbanists/idea-map/blob/2332daca062204db15bb8677e07a51c0cba653d3/docs/test-procedures/beta-acceptance.md)
 define the smaller launch scope.
 
 The existing service remains operational. Beta planning does not authorize
